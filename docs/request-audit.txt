@@ -255,3 +255,14 @@ Limits
 - Emulator checks do not establish physical ghosting or panel waveform quality.
     Screen hardware behavior is controlled by the operating system/device settings.
 - Earlier Mihon upstream PR work is separate from these Daihon UI changes.
+
+Pending requests — 2026-12-08
+
+[ ] Add a proper failed-updates interface, with clickable manga entries listed
+    under headers.
+[ ] Rebase onto the latest Daihon base.
+[ ] Show "Resume from Chapter X (Y)", where Y is the number of chapters the
+    reading session would cover. Count distinct chapter numbers in the relevant
+    chapter-list entries, including fractional chapters. Count duplicate entries
+    from different translators only once. Do not calculate Y by subtracting
+    chapter numbers.
