@@ -266,3 +266,4 @@ Pending requests — 2026-12-08
     chapter-list entries, including fractional chapters. Count duplicate entries
     from different translators only once. Do not calculate Y by subtracting
     chapter numbers.
+[ ] Completely rewrite the README.
